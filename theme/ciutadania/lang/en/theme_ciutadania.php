@@ -7,4 +7,5 @@ $string['region-main'] = 'Main';
 $string['customsettings'] = 'CiutadanIA custom settings';
 $string['customsettings_desc'] = 'Additional settings specific to the CiutadanIA theme.';
 $string['footerlogos'] = 'Universitat Politècnica de Catalunya – IDEAI, with the support of the Generalitat de Catalunya and i2CAT';
+$string['footersupport'] = 'With the support of';
 $string['footerterms'] = 'Terms of use';

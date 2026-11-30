@@ -43,8 +43,19 @@
 
 <footer id="page-footer" class="footer-popover bg-white">
     <div class="ciutadania-footer">
-        <img class="ciutadania-footer-logos" src="{{config.wwwroot}}/theme/ciutadania/img/logos.jpg"
-             alt="{{#str}}footerlogos, theme_ciutadania{{/str}}" width="1280" height="83" loading="lazy">
+        <div class="ciutadania-footer-logos" role="group" aria-label="{{#str}}footerlogos, theme_ciutadania{{/str}}">
+            <img class="logo-upc" src="{{config.wwwroot}}/theme/ciutadania/img/UPC-IDEAI.webp"
+                 alt="Universitat Politècnica de Catalunya – IDEAI" width="388" height="69" loading="lazy">
+            <span class="ciutadania-footer-support">{{#str}}footersupport, theme_ciutadania{{/str}}</span>
+            <div class="ciutadania-footer-sponsors">
+                <img src="{{config.wwwroot}}/theme/ciutadania/img/generalitat.webp"
+                     alt="Generalitat de Catalunya" width="229" height="58" loading="lazy">
+                <img src="{{config.wwwroot}}/theme/ciutadania/img/tothom.webp"
+                     alt="Tothom" width="190" height="60" loading="lazy">
+                <img src="{{config.wwwroot}}/theme/ciutadania/img/i2cat.webp"
+                     alt="i2CAT" width="212" height="60" loading="lazy">
+            </div>
+        </div>
         <div class="ciutadania-footer-links">
             <a href="{{config.wwwroot}}/admin/tool/policy/viewall.php">{{#str}}footerterms, theme_ciutadania{{/str}}</a>
         </div>
