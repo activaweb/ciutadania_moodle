@@ -80,16 +80,17 @@ button,
 #page-footer .ciutadania-footer {
     background-color: $color-negre;
     text-align: center;
-    padding: 0.75rem 8vw 0.75rem;
+    padding: 0.75rem 1rem 0.75rem;
 
-    /* Dos blocs: UPC-IDEAI a l'esquerra i "Amb el suport de" + 3 logos a la dreta,
-       separats de banda a banda. En pantalla estreta s'apilen centrats. */
+    /* Dos blocs centrats: UPC-IDEAI i "Amb el suport de" + 3 logos.
+       Entre els dos blocs hi ha més espai que entre els logos de dins.
+       En pantalla estreta s'apilen centrats. */
     .ciutadania-footer-logos {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        justify-content: space-between;
-        gap: 1rem 3rem;
+        justify-content: center;
+        gap: 1rem 5rem;
 
         img {
             display: block;
