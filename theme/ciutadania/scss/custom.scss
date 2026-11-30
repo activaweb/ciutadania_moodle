@@ -231,3 +231,18 @@ button,
         }
     }
 }
+
+/* Menú principal: amaga Inici, Tauler i Els meus cursos */
+.primary-navigation .moremenu li[data-key="home"],
+.primary-navigation .moremenu li[data-key="myhome"],
+.primary-navigation .moremenu li[data-key="mycourses"] {
+    display: none !important;
+}
+
+/* Lema entre el logo i el menú (templates/theme_boost/navbar.mustache) */
+.navbar .ciutadania-navbar-lema {
+    color: var(--bs-nav-link-color);
+    font-size: inherit;
+    font-weight: inherit;
+    white-space: nowrap;
+}

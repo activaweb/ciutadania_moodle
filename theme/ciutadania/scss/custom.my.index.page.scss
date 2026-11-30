@@ -6,6 +6,11 @@ body#page-my-index #page #topofscroll #page-content #region-main section {
     border: 0px;
 }
 
+body#page-my-index #page #topofscroll {
+    width: 70vw;
+    max-width: 70vw;
+}
+
 body#page-my-index #page #topofscroll header {
     display: none;
 }

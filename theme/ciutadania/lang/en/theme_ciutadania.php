@@ -9,3 +9,4 @@ $string['customsettings_desc'] = 'Additional settings specific to the CiutadanIA
 $string['footerlogos'] = 'Universitat Politècnica de Catalunya – IDEAI, with the support of the Generalitat de Catalunya and i2CAT';
 $string['footersupport'] = 'With the support of';
 $string['footerterms'] = 'Terms of use';
+$string['navbarlema'] = 'Artificial Intelligence training for everyone';

@@ -9,3 +9,4 @@ $string['customsettings_desc'] = 'Configuracions addicionals específiques del t
 $string['footerlogos'] = 'Universitat Politècnica de Catalunya – IDEAI, amb el suport de la Generalitat de Catalunya i i2CAT';
 $string['footersupport'] = 'Amb el suport de';
 $string['footerterms'] = 'Condicions d\'ús';
+$string['navbarlema'] = 'Formació en Intel·ligència Artificial per a tothom';
