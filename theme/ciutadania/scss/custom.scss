@@ -232,10 +232,11 @@ button,
     }
 }
 
-/* Menú principal: amaga Inici, Tauler i Els meus cursos */
+/* Menú principal: amaga Inici, Tauler, Els meus cursos i Calendari */
 .primary-navigation .moremenu li[data-key="home"],
 .primary-navigation .moremenu li[data-key="myhome"],
-.primary-navigation .moremenu li[data-key="mycourses"] {
+.primary-navigation .moremenu li[data-key="mycourses"],
+.primary-navigation .moremenu li[data-key="calendar"] {
     display: none !important;
 }
 
